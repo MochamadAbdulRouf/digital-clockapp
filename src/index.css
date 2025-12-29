@@ -1,0 +1,29 @@
+@import url('https://fonts.googleapis.com/css2?family=Geom:ital,wght@0,300..900;1,300..900&family=Rubik+Gemstones&display=swap');
+
+body{
+    background-image: url(assets/mountain.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    align-items: center;
+}
+
+.clock-container {
+    backdrop-filter: blur(5px);
+    width: 100vw;
+    padding: 10px 0;
+}
+
+.clock {
+    color: white;
+    font-family: 'Rubik Gemstones';
+    font-size: 6rem;
+    font-weight: bold;
+    text-align: center; 
+    text-shadow: 3px 4px 3px rgb(73, 73, 73);
+}
